@@ -1,0 +1,33 @@
+/node_modules
+/dist
+/.env
+/.env.local
+/.env.development
+/.env.test
+/.env.production
+/coverage
+/logs
+/pm2
+.DS_Store
+*.log
+*.pid
+*.seed
+*.backup
+*.zip
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+# Optional: Ignore build artifacts
+/build
+# Optional: Ignore OS-specific files
+Thumbs.db
+Desktop.ini
+# Optional: Ignore IDE-specific files
+*.iml
+*.ipr
+*.iws
+# Optional: Ignore npm debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
